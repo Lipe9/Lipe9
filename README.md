@@ -24,7 +24,7 @@ Busco oportunidades de **estágio ou vaga júnior** para aplicar meus conhecimen
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fellipe125-/)
 [![Instagram](https://img.shields.io/badge/Instagram-Seguir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipezy_9)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Em%20Constru%C3%A7%C3%A3o-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://SEU-LINK-DO-PORTFOLIO)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://felipecard.netlify.app/)
 
 </div>
 
@@ -68,12 +68,12 @@ Busco oportunidades de **estágio ou vaga júnior** para aplicar meus conhecimen
 <div align="center">
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&cache_seconds=86400"
+    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&cache_seconds=86400"
     alt="Estatísticas do GitHub de Felipe Silva"
   />
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&cache_seconds=86400"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9&cache_seconds=86400"
     alt="Linguagens mais utilizadas por Felipe Silva"
   />
 </div>
@@ -84,7 +84,7 @@ Busco oportunidades de **estágio ou vaga júnior** para aplicar meus conhecimen
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fellipe125-/)
 [![Instagram](https://img.shields.io/badge/Instagram-felipezy_9-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipezy_9)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://SEU-LINK-DO-PORTFOLIO)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://felipecard.netlify.app/)
 
 </div>
 
