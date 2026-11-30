@@ -8,7 +8,7 @@
   />
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=40D4A5&center=true&vCenter=true&width=720&lines=Desenvolvedor+Web;Estágio+e+Vagas+Júnior;Construindo+soluções+com+código"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=40D4A5&center=true&vCenter=true&width=720&lines=Desenvolvedor+Web;Est%C3%A1gio+e+Vagas+J%C3%BAnior;Construindo+solu%C3%A7%C3%B5es+com+c%C3%B3digo"
     alt="Desenvolvedor Web"
   />
 
