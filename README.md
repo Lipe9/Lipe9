@@ -16,7 +16,7 @@
 
 # Olá! Eu sou Felipe Silva 👋
 
-**Desenvolvedor Web em formação**, técnico em **Análise e Desenvolvimento de Sistemas** e estudante de **Ciências da Computação** — atualmente no **3º de 8 semestres**.
+**Desenvolvedor Web em formação**, técnico em **Análise e Desenvolvimento de Sistemas** e estudante de **Ciências da Computação** — atualmente no **4º de 8 semestres**.
 
 Sou movido pela aprendizagem contínua e busco oportunidades de **estágio ou vaga júnior** para colaborar em projetos reais, evoluir tecnicamente e contribuir com soluções eficientes para pessoas e empresas.
 
@@ -31,7 +31,7 @@ Sou movido pela aprendizagem contínua e busco oportunidades de **estágio ou va
 ## 🌱 Sobre mim
 
 - 🎓 Técnico em **Análise e Desenvolvimento de Sistemas** concluído
-- 🎓 Bacharelado em **Ciências da Computação** em andamento · 3º de 8 semestres
+- 🎓 Bacharelado em **Ciências da Computação** em andamento · 4º de 8 semestres
 - 💻 Interesse em desenvolvimento **Web**, dados e automação
 - 🎯 Disponível para oportunidades de **estágio e desenvolvimento júnior**
 - 🚀 Foco em evoluir constantemente por meio de projetos práticos
