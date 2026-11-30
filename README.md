@@ -1,12 +1,8 @@
-<!-- Banner personalizado inspirado no modelo enviado -->
+<!-- Banner principal -->
 <div align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020806,35:063B1C,72:05A84F,100:39FF14&section=header&text=Felipe%20Silva&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38"
     alt="Felipe Silva — Banner personalizado"
-  />
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:39FF14,50:05A84F,100:020806&section=footer"
-    alt="Ondulação verde inferior do banner"
   />
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=Tecnologia;Desenvolvimento+Web;Dados+e+Automa%C3%A7%C3%A3o"
@@ -72,12 +68,12 @@ Busco oportunidades de **estágio ou vaga júnior** para aplicar meus conhecimen
 <div align="center">
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14"
+    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&cache_seconds=86400"
     alt="Estatísticas do GitHub de Felipe Silva"
   />
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&cache_seconds=86400"
     alt="Linguagens mais utilizadas por Felipe Silva"
   />
 </div>
@@ -90,4 +86,12 @@ Busco oportunidades de **estágio ou vaga júnior** para aplicar meus conhecimen
 [![Instagram](https://img.shields.io/badge/Instagram-felipezy_9-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipezy_9)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://SEU-LINK-DO-PORTFOLIO)
 
+</div>
+
+<!-- Footer na parte inferior da página -->
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:020806,50:05A84F,100:39FF14&section=footer"
+    alt="Footer verde neon"
+  />
 </div>
