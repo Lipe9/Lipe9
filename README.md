@@ -16,7 +16,7 @@ Estou em busca da minha primeira oportunidade profissional em **desenvolvimento 
 
 ## 🎓 Formação
 
-- **Ciência da Computação** — Bacharelado em andamento · 3º de 8 semestres
+- **Ciência da Computação** — Bacharelado em andamento · 4º de 8 semestres
 - **Análise e Desenvolvimento de Sistemas** — Curso Técnico concluído
 
 ## 💻 Competências técnicas
