@@ -5,6 +5,10 @@
     alt="Felipe Silva — Banner personalizado"
   />
   <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:39FF14,50:05A84F,100:020806&section=footer"
+    alt="Ondulação verde inferior do banner"
+  />
+  <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=Tecnologia;Desenvolvimento+Web;Dados+e+Automa%C3%A7%C3%A3o"
     alt="Tecnologia, Desenvolvimento Web e Dados"
   />
