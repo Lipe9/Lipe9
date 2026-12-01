@@ -7,8 +7,37 @@
       <stop offset="75%" stop-color="#26323F" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#21262D" stop-opacity="0" />
     </linearGradient>
+
+    <linearGradient id="div-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="div-clip">
+      <rect x="20" y="8" width="1160" height="4" />
+    </clipPath>
+
+    <style>
+      @keyframes slide-pulse {
+        0% { transform: translateX(-220px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      @keyframes diamond-glow {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.82); }
+      }
+      .pulse-line { animation: slide-pulse 5s ease-in-out infinite; }
+      .diamond-core { transform-box: fill-box; transform-origin: center; animation: diamond-glow 2.4s ease-in-out infinite; }
+    </style>
   </defs>
+
   <line x1="20" y1="10" x2="1180" y2="10" stroke="url(#div-line)" stroke-width="1.2" />
-  <circle cx="600" cy="10" r="6" fill="#10B981" fill-opacity="0.16" />
-  <polygon points="600,5.5 604.5,10 600,14.5 595.5,10" fill="#34D399" />
+  <g clip-path="url(#div-clip)">
+    <rect class="pulse-line" x="0" y="9" width="220" height="2" fill="url(#div-pulse)" />
+  </g>
+  <circle cx="600" cy="10" r="6" fill="#10B981" fill-opacity="0.18" />
+  <polygon class="diamond-core" points="600,5.5 604.5,10 600,14.5 595.5,10" fill="#34D399" />
 </svg>

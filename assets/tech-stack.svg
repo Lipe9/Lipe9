@@ -1,147 +1,320 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Stack Tecnológica de Felipe Silva">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" width="1200" height="382" role="img" aria-label="Stack Tecnológica de Felipe Silva — Ecossistema em Movimento">
   <defs>
-    <linearGradient id="stack-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1017" />
-      <stop offset="100%" stop-color="#121923" />
+    <linearGradient id="ts-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F16" />
+      <stop offset="55%" stop-color="#0D141E" />
+      <stop offset="100%" stop-color="#0F1722" />
     </linearGradient>
 
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.8" />
-      <stop offset="60%" stop-color="#34D399" stop-opacity="0.25" />
+    <linearGradient id="ts-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#21262D" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.35" />
+    </linearGradient>
+
+    <radialGradient id="ts-glow-l" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ts-glow-r" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ts-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
     </linearGradient>
 
-    <clipPath id="clip-tl"><rect x="1" y="4" width="587" height="152" rx="14" /></clipPath>
-    <clipPath id="clip-tr"><rect x="612" y="4" width="587" height="152" rx="14" /></clipPath>
-    <clipPath id="clip-bl"><rect x="1" y="174" width="587" height="152" rx="14" /></clipPath>
-    <clipPath id="clip-br"><rect x="612" y="174" width="587" height="152" rx="14" /></clipPath>
+    <linearGradient id="ts-fade-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="7%" stop-color="#FFFFFF" />
+      <stop offset="93%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+
+    <mask id="edge-fade">
+      <rect x="20" y="70" width="1160" height="166" fill="url(#ts-fade-grad)" />
+    </mask>
+
+    <pattern id="ts-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#10B981" fill-opacity="0.11" />
+    </pattern>
+
+    <clipPath id="outer-clip">
+      <rect x="1" y="1" width="1198" height="380" rx="18" />
+    </clipPath>
+
+    <clipPath id="marquee-clip">
+      <rect x="20" y="70" width="1160" height="166" />
+    </clipPath>
 
     <style>
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes top-shimmer {
+        0% { transform: translateX(-340px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(0.82); }
+      }
+      @keyframes marquee-left {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1232px); }
+      }
+      @keyframes marquee-right {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(1232px); }
+      }
+      @keyframes bar-sweep {
+        0%, 100% { transform: scaleX(0.45); opacity: 0.7; }
+        50% { transform: scaleX(1); opacity: 1; }
+      }
+
+      .ts-top-beam { animation: top-shimmer 6s ease-in-out infinite; }
+      .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+      .marquee-left { animation: marquee-left 28s linear infinite; }
+      .marquee-right { animation: marquee-right 26s linear infinite; }
+      .micro-bar-1 { transform-box: fill-box; transform-origin: left; animation: bar-sweep 3.2s ease-in-out infinite 0s; }
+      .micro-bar-2 { transform-box: fill-box; transform-origin: left; animation: bar-sweep 3.2s ease-in-out infinite 0.8s; }
+      .micro-bar-3 { transform-box: fill-box; transform-origin: left; animation: bar-sweep 3.2s ease-in-out infinite 1.6s; }
+      .micro-bar-4 { transform-box: fill-box; transform-origin: left; animation: bar-sweep 3.2s ease-in-out infinite 2.4s; }
     </style>
+
+    <!-- ==================== TRACK 1: 7 TILES (7 * 176 = 1232px) ==================== -->
+    <g id="track1">
+      <!-- 1. HTML5 -->
+      <g transform="translate(0, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#E34F26" fill-opacity="0.85" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#E34F26" fill-opacity="0.16" stroke="#E34F26" stroke-opacity="0.4" stroke-width="1" />
+        <path d="M26 26 L21 32 L26 38 M36 26 L41 32 L36 38 M33 24 L29 40" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">HTML5</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Front-end</text>
+      </g>
+
+      <!-- 2. CSS3 -->
+      <g transform="translate(176, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#1572B6" fill-opacity="0.85" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#1572B6" fill-opacity="0.18" stroke="#1572B6" stroke-opacity="0.45" stroke-width="1" />
+        <path d="M23 26 H39 M22 32 H38 M24 38 H37 M29 23 L26 41 M35 23 L32 41" fill="none" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">CSS3</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Front-end</text>
+      </g>
+
+      <!-- 3. JavaScript -->
+      <g transform="translate(352, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#F7DF1E" fill-opacity="0.85" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#F7DF1E" fill-opacity="0.16" stroke="#F7DF1E" stroke-opacity="0.45" stroke-width="1" />
+        <text x="31" y="37" text-anchor="middle" class="mono" font-size="14" font-weight="800" fill="#F7DF1E">JS</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">JavaScript</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Web / Core</text>
+      </g>
+
+      <!-- 4. Node.js -->
+      <g transform="translate(528, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#339933" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#339933" fill-opacity="0.16" stroke="#339933" stroke-opacity="0.45" stroke-width="1" />
+        <polygon points="31,21 40,26.5 40,37.5 31,43 22,37.5 22,26.5" fill="none" stroke="#4ADE80" stroke-width="1.6" stroke-linejoin="round" />
+        <text x="31" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#4ADE80">N</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Node.js</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Back-end</text>
+      </g>
+
+      <!-- 5. PHP -->
+      <g transform="translate(704, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#777BB4" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#777BB4" fill-opacity="0.18" stroke="#777BB4" stroke-opacity="0.45" stroke-width="1" />
+        <ellipse cx="31" cy="32" rx="12" ry="7.5" fill="none" stroke="#A5A9E3" stroke-width="1.5" />
+        <text x="31" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#A5A9E3">php</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">PHP</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Back-end</text>
+      </g>
+
+      <!-- 6. Python -->
+      <g transform="translate(880, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#3776AB" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#3776AB" fill-opacity="0.18" stroke="#3776AB" stroke-opacity="0.45" stroke-width="1" />
+        <rect x="22" y="23" width="11" height="9" rx="3" fill="#60A5FA" />
+        <rect x="29" y="32" width="11" height="9" rx="3" fill="#FACC15" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Python</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Dados / Auto</text>
+      </g>
+
+      <!-- 7. Java -->
+      <g transform="translate(1056, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#ED8B00" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#ED8B00" fill-opacity="0.16" stroke="#ED8B00" stroke-opacity="0.45" stroke-width="1" />
+        <path d="M24 31 H36 V36 C36 39 33.5 41 30 41 C26.5 41 24 39 24 36 Z M36 32.5 H38.5 C39.6 32.5 40 33.5 40 34.5 C40 35.8 39 36.5 38 36.5 H36 M27 27 C27 25 29 24.5 29 22.5 M32 27 C32 25 34 24.5 34 22.5" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Java</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Back-end</text>
+      </g>
+    </g>
+
+    <!-- ==================== TRACK 2: 7 TILES (7 * 176 = 1232px) ==================== -->
+    <g id="track2">
+      <!-- 1. C -->
+      <g transform="translate(0, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#A8B9CC" fill-opacity="0.85" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#A8B9CC" fill-opacity="0.14" stroke="#A8B9CC" stroke-opacity="0.4" stroke-width="1" />
+        <polygon points="31,21 40,26.5 40,37.5 31,43 22,37.5 22,26.5" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-linejoin="round" />
+        <text x="31" y="36" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#E2E8F0">C</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Linguagem C</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Sistemas</text>
+      </g>
+
+      <!-- 2. C# -->
+      <g transform="translate(176, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#9B4F96" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#9B4F96" fill-opacity="0.18" stroke="#9B4F96" stroke-opacity="0.45" stroke-width="1" />
+        <polygon points="31,21 40,26.5 40,37.5 31,43 22,37.5 22,26.5" fill="none" stroke="#D8B4FE" stroke-width="1.5" stroke-linejoin="round" />
+        <text x="31" y="36" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#E9D5FF">C#</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">C# / .NET</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Back-end</text>
+      </g>
+
+      <!-- 3. Flutter -->
+      <g transform="translate(352, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#38BDF8" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#02569B" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+        <path d="M23 33 L32 23 H38 L26 36 Z M29 36 L34 31 H39 L32 38 L39 42 H33 Z" fill="#38BDF8" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Flutter</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Mobile</text>
+      </g>
+
+      <!-- 4. Dart -->
+      <g transform="translate(528, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#0175C2" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#0175C2" fill-opacity="0.2" stroke="#0175C2" stroke-opacity="0.5" stroke-width="1" />
+        <polygon points="24,27 31,22 39,30 39,38 30,41 24,35" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round" />
+        <line x1="25" y1="27" x2="39" y2="38" stroke="#60A5FA" stroke-width="1.4" />
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Dart</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Mobile</text>
+      </g>
+
+      <!-- 5. MySQL -->
+      <g transform="translate(704, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#4479A1" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#4479A1" fill-opacity="0.2" stroke="#4479A1" stroke-opacity="0.5" stroke-width="1" />
+        <g fill="none" stroke="#60A5FA" stroke-width="1.5">
+          <ellipse cx="31" cy="25" rx="8.5" ry="3.2" />
+          <path d="M22.5 25 V39 C22.5 40.8 26.3 42.2 31 42.2 C35.7 42.2 39.5 40.8 39.5 39 V25" />
+          <path d="M22.5 32 C22.5 33.8 26.3 35.2 31 35.2 C35.7 35.2 39.5 33.8 39.5 32" />
+        </g>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">MySQL</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Database</text>
+      </g>
+
+      <!-- 6. Git -->
+      <g transform="translate(880, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#F05032" fill-opacity="0.9" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#F05032" fill-opacity="0.16" stroke="#F05032" stroke-opacity="0.45" stroke-width="1" />
+        <g fill="none" stroke="#FB7185" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="26" cy="26" r="2.2" />
+          <circle cx="26" cy="39" r="2.2" />
+          <circle cx="36" cy="30" r="2.2" />
+          <line x1="26" y1="28.2" x2="26" y2="36.8" />
+          <path d="M36 32.2 C36 36 26 34 26 36.8" />
+        </g>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">Git</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Versionamento</text>
+      </g>
+
+      <!-- 7. GitHub -->
+      <g transform="translate(1056, 0)">
+        <rect width="160" height="64" rx="12" fill="#111822" stroke="#24303E" stroke-width="1" />
+        <rect x="20" y="0" width="120" height="2" rx="1" fill="#E6EDF3" fill-opacity="0.75" />
+        <rect x="12" y="13" width="38" height="38" rx="9" fill="#E6EDF3" fill-opacity="0.1" stroke="#E6EDF3" stroke-opacity="0.3" stroke-width="1" />
+        <circle cx="31" cy="32" r="9.5" fill="none" stroke="#E6EDF3" stroke-width="1.5" />
+        <text x="31" y="35.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F0F6FC">{}</text>
+        <text x="60" y="31" class="sans" font-size="14" font-weight="700" fill="#F0F6FC">GitHub</text>
+        <text x="60" y="47" class="mono" font-size="10" fill="#8B949E">Colaboração</text>
+      </g>
+    </g>
   </defs>
 
-  <!-- CARD 01: FRONT-END -->
-  <g clip-path="url(#clip-tl)">
-    <rect x="1" y="4" width="587" height="152" rx="14" fill="url(#stack-bg)" />
-    <rect x="1" y="4" width="587" height="2.5" fill="url(#accent-line)" />
+  <!-- Outer Card Shell -->
+  <g clip-path="url(#outer-clip)">
+    <rect x="1" y="1" width="1198" height="380" rx="18" fill="url(#ts-bg)" />
+    <rect x="1" y="1" width="1198" height="380" fill="url(#ts-dots)" />
+    <rect x="1" y="1" width="1198" height="380" fill="url(#ts-glow-l)" />
+    <rect x="1" y="1" width="1198" height="380" fill="url(#ts-glow-r)" />
+    <rect class="ts-top-beam" x="0" y="1" width="340" height="2" fill="url(#ts-shimmer)" />
   </g>
-  <rect x="1" y="4" width="587" height="152" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
+  <rect x="1" y="1" width="1198" height="380" rx="18" fill="none" stroke="url(#ts-border)" stroke-width="1.2" />
 
-  <text x="29" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">01 // FRONT-END</text>
-  <text x="29" y="57" class="sans" font-size="13.5" fill="#8B949E">Interfaces responsivas e interatividade web</text>
+  <!-- Header Bar -->
+  <circle class="pulse-dot" cx="34" cy="36" r="4" fill="#34D399" />
+  <text x="48" y="40" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#10B981">TECH STACK // <tspan fill="#F0F6FC">ECOSSISTEMA EM MOVIMENTO</tspan></text>
 
-  <!-- Pills Row -->
-  <g>
-    <!-- HTML5 -->
-    <rect x="29" y="84" width="110" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="48" cy="102" r="4" fill="#E34F26" />
-    <text x="61" y="106.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">HTML5</text>
+  <rect x="946" y="23" width="228" height="26" rx="13" fill="#0D241C" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
+  <text x="1060" y="40" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#34D399">14 TECNOLOGIAS · 4 PILARES</text>
 
-    <!-- CSS3 -->
-    <rect x="151" y="84" width="100" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="170" cy="102" r="4" fill="#1572B6" />
-    <text x="183" y="106.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">CSS3</text>
-
-    <!-- JavaScript -->
-    <rect x="263" y="84" width="140" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="282" cy="102" r="4" fill="#F7DF1E" />
-    <text x="295" y="106.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">JavaScript</text>
-  </g>
-
-  <!-- CARD 02: BACK-END & LINGUAGENS -->
-  <g clip-path="url(#clip-tr)">
-    <rect x="612" y="4" width="587" height="152" rx="14" fill="url(#stack-bg)" />
-    <rect x="612" y="4" width="587" height="2.5" fill="url(#accent-line)" />
-  </g>
-  <rect x="612" y="4" width="587" height="152" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
-
-  <text x="640" y="34" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">02 // BACK-END &amp; LINGUAGENS</text>
-  <text x="640" y="55" class="sans" font-size="13.5" fill="#8B949E">Lógica de servidor, scripts e fundamentos</text>
-
-  <!-- Row 1 -->
-  <g>
-    <!-- Node.js -->
-    <rect x="640" y="68" width="120" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="659" cy="85" r="4" fill="#339933" />
-    <text x="672" y="89.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Node.js</text>
-
-    <!-- PHP -->
-    <rect x="772" y="68" width="96" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="791" cy="85" r="4" fill="#777BB4" />
-    <text x="804" y="89.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">PHP</text>
-
-    <!-- Python -->
-    <rect x="880" y="68" width="118" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="899" cy="85" r="4" fill="#3776AB" />
-    <text x="912" y="89.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Python</text>
+  <!-- Dual-Track Infinite Marquee -->
+  <g clip-path="url(#marquee-clip)">
+    <g mask="url(#edge-fade)">
+      <!-- Track 1: Moving Left -->
+      <g class="marquee-left">
+        <use href="#track1" x="0" y="76" />
+        <use href="#track1" x="1232" y="76" />
+      </g>
+      <!-- Track 2: Moving Right -->
+      <g class="marquee-right">
+        <use href="#track2" x="-1232" y="158" />
+        <use href="#track2" x="0" y="158" />
+      </g>
+    </g>
   </g>
 
-  <!-- Row 2 -->
-  <g>
-    <!-- Java -->
-    <rect x="640" y="110" width="102" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="659" cy="127" r="4" fill="#ED8B00" />
-    <text x="672" y="131.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Java</text>
+  <!-- Bottom 4-Column Quick-Scan Summary Strip -->
+  <!-- Card 1 -->
+  <rect x="25" y="254" width="274" height="102" rx="12" fill="#0B1017" stroke="#21262D" stroke-width="1.1" />
+  <text x="43" y="280" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#10B981">01 · FRONT-END</text>
+  <text x="43" y="305" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">HTML5 · CSS3 · JavaScript</text>
+  <text x="43" y="324" class="sans" font-size="11.5" fill="#8B949E">Interfaces web responsivas</text>
+  <rect x="43" y="338" width="238" height="3" rx="1.5" fill="#161B22" />
+  <rect class="micro-bar-1" x="43" y="338" width="180" height="3" rx="1.5" fill="#10B981" />
 
-    <!-- C -->
-    <rect x="754" y="110" width="78" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="773" cy="127" r="4" fill="#A8B9CC" />
-    <text x="786" y="131.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">C</text>
+  <!-- Card 2 -->
+  <rect x="317" y="254" width="274" height="102" rx="12" fill="#0B1017" stroke="#21262D" stroke-width="1.1" />
+  <text x="335" y="280" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#10B981">02 · BACK-END</text>
+  <text x="335" y="305" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Node.js · PHP · Python</text>
+  <text x="335" y="324" class="sans" font-size="12" fill="#C9D1D9">Java · Linguagem C · C#</text>
+  <rect x="335" y="338" width="238" height="3" rx="1.5" fill="#161B22" />
+  <rect class="micro-bar-2" x="335" y="338" width="210" height="3" rx="1.5" fill="#34D399" />
 
-    <!-- C# -->
-    <rect x="844" y="110" width="88" height="34" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="863" cy="127" r="4" fill="#9B4F96" />
-    <text x="876" y="131.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">C#</text>
-  </g>
+  <!-- Card 3 -->
+  <rect x="609" y="254" width="274" height="102" rx="12" fill="#0B1017" stroke="#21262D" stroke-width="1.1" />
+  <text x="627" y="280" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#10B981">03 · MOBILE</text>
+  <text x="627" y="305" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Flutter · Dart</text>
+  <text x="627" y="324" class="sans" font-size="11.5" fill="#8B949E">Apps multiplataforma</text>
+  <rect x="627" y="338" width="238" height="3" rx="1.5" fill="#161B22" />
+  <rect class="micro-bar-3" x="627" y="338" width="155" height="3" rx="1.5" fill="#06B6D4" />
 
-  <!-- CARD 03: MOBILE -->
-  <g clip-path="url(#clip-bl)">
-    <rect x="1" y="174" width="587" height="152" rx="14" fill="url(#stack-bg)" />
-    <rect x="1" y="174" width="587" height="2.5" fill="url(#accent-line)" />
-  </g>
-  <rect x="1" y="174" width="587" height="152" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
-
-  <text x="29" y="204" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">03 // MOBILE</text>
-  <text x="29" y="227" class="sans" font-size="13.5" fill="#8B949E">Desenvolvimento multiplataforma</text>
-
-  <g>
-    <!-- Flutter -->
-    <rect x="29" y="254" width="114" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="48" cy="272" r="4" fill="#02569B" />
-    <text x="61" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Flutter</text>
-
-    <!-- Dart -->
-    <rect x="155" y="254" width="100" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="174" cy="272" r="4" fill="#0175C2" />
-    <text x="187" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Dart</text>
-  </g>
-
-  <!-- CARD 04: DADOS & FERRAMENTAS -->
-  <g clip-path="url(#clip-br)">
-    <rect x="612" y="174" width="587" height="152" rx="14" fill="url(#stack-bg)" />
-    <rect x="612" y="174" width="587" height="2.5" fill="url(#accent-line)" />
-  </g>
-  <rect x="612" y="174" width="587" height="152" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
-
-  <text x="640" y="204" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">04 // DADOS &amp; FERRAMENTAS</text>
-  <text x="640" y="227" class="sans" font-size="13.5" fill="#8B949E">Persistência relacional e versionamento</text>
-
-  <g>
-    <!-- MySQL -->
-    <rect x="640" y="254" width="114" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="659" cy="272" r="4" fill="#4479A1" />
-    <text x="672" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">MySQL</text>
-
-    <!-- Git -->
-    <rect x="766" y="254" width="90" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="785" cy="272" r="4" fill="#F05032" />
-    <text x="798" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">Git</text>
-
-    <!-- GitHub -->
-    <rect x="868" y="254" width="118" height="36" rx="8" fill="#161B22" stroke="#26323F" stroke-width="1" />
-    <circle cx="887" cy="272" r="4" fill="#E6EDF3" />
-    <text x="900" y="276.5" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">GitHub</text>
-  </g>
+  <!-- Card 4 -->
+  <rect x="901" y="254" width="274" height="102" rx="12" fill="#0B1017" stroke="#21262D" stroke-width="1.1" />
+  <text x="919" y="280" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#10B981">04 · DADOS &amp; GIT</text>
+  <text x="919" y="305" class="sans" font-size="13.5" font-weight="600" fill="#F0F6FC">MySQL · Git · GitHub</text>
+  <text x="919" y="324" class="sans" font-size="11.5" fill="#8B949E">Dados relacionais &amp; código</text>
+  <rect x="919" y="338" width="238" height="3" rx="1.5" fill="#161B22" />
+  <rect class="micro-bar-4" x="919" y="338" width="195" height="3" rx="1.5" fill="#34D399" />
 </svg>

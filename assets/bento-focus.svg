@@ -1,98 +1,233 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="1200" height="206" role="img" aria-label="Formação, Áreas de Foco e Disponibilidade">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Formação, Especialidades e Objetivo — Dashboard Interativo">
   <defs>
-    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bf-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1017" />
       <stop offset="100%" stop-color="#121923" />
     </linearGradient>
 
-    <linearGradient id="accent-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.85" />
-      <stop offset="65%" stop-color="#34D399" stop-opacity="0.35" />
+    <radialGradient id="bf-glow-tl" cx="12%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bf-glow-br" cx="88%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="bf-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
     </linearGradient>
 
-    <linearGradient id="progress-fill" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="bf-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#10B981" />
       <stop offset="100%" stop-color="#34D399" />
     </linearGradient>
 
-    <clipPath id="clip-c1"><rect x="1" y="5" width="382" height="196" rx="14" /></clipPath>
-    <clipPath id="clip-c2"><rect x="409" y="5" width="382" height="196" rx="14" /></clipPath>
-    <clipPath id="clip-c3"><rect x="817" y="5" width="382" height="196" rx="14" /></clipPath>
+    <pattern id="bf-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#10B981" fill-opacity="0.11" />
+    </pattern>
+
+    <clipPath id="bf-c1"><rect x="1" y="6" width="382" height="252" rx="16" /></clipPath>
+    <clipPath id="bf-c2"><rect x="409" y="6" width="382" height="252" rx="16" /></clipPath>
+    <clipPath id="bf-c3"><rect x="817" y="6" width="382" height="252" rx="16" /></clipPath>
 
     <style>
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.4; }
+
+      @keyframes beam {
+        0% { transform: translateX(-180px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(400px); opacity: 0; }
       }
-      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(0.82); }
+      }
+      @keyframes travel-y {
+        0% { transform: translateY(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateY(46px); opacity: 0; }
+      }
+      @keyframes ring-breathe {
+        0%, 100% { stroke-dashoffset: 132; opacity: 1; }
+        50% { stroke-dashoffset: 144; opacity: 0.85; }
+      }
+      @keyframes eq {
+        0%, 100% { transform: scaleY(0.35); opacity: 0.55; }
+        50% { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes radar {
+        0% { transform: scale(0.5); opacity: 0.85; }
+        100% { transform: scale(2.8); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .beam-1 { animation: beam 5.4s ease-in-out infinite 0s; }
+      .beam-2 { animation: beam 5.4s ease-in-out infinite 1.8s; }
+      .beam-3 { animation: beam 5.4s ease-in-out infinite 3.6s; }
+
+      .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out infinite; }
+      .travel-dot { animation: travel-y 2.6s ease-in-out infinite; }
+      .ring-arc { animation: ring-breathe 4s ease-in-out infinite; }
+
+      .eq-bar { transform-box: fill-box; transform-origin: bottom; animation: eq 1.3s ease-in-out infinite; }
+      .eq-d1 { animation-delay: 0s; }
+      .eq-d2 { animation-delay: 0.25s; }
+      .eq-d3 { animation-delay: 0.5s; }
+      .eq-d4 { animation-delay: 0.15s; }
+      .eq-d5 { animation-delay: 0.45s; }
+      .eq-d6 { animation-delay: 0.7s; }
+
+      .radar-ring-1 { transform-box: fill-box; transform-origin: center; animation: radar 2.6s ease-out infinite 0s; }
+      .radar-ring-2 { transform-box: fill-box; transform-origin: center; animation: radar 2.6s ease-out infinite 1.3s; }
+      .cursor-blink { animation: blink 1.1s steps(1, end) infinite; }
     </style>
   </defs>
 
-  <!-- CARD 01: FORMAÇÃO -->
-  <g clip-path="url(#clip-c1)">
-    <rect x="1" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
-    <rect x="1" y="5" width="382" height="2.5" fill="url(#accent-top)" />
+  <!-- ==================== PANEL 01: FORMAÇÃO ==================== -->
+  <g clip-path="url(#bf-c1)">
+    <rect x="1" y="6" width="382" height="252" rx="16" fill="url(#bf-card-bg)" />
+    <rect x="1" y="6" width="382" height="252" fill="url(#bf-dots)" />
+    <rect x="1" y="6" width="382" height="252" fill="url(#bf-glow-tl)" />
+    <rect x="1" y="6" width="382" height="2" fill="#10B981" fill-opacity="0.2" />
+    <rect class="beam-1" x="1" y="6" width="160" height="2.5" fill="url(#bf-beam)" />
   </g>
-  <rect x="1" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
+  <rect x="1" y="6" width="382" height="252" rx="16" fill="none" stroke="#21262D" stroke-width="1.2" />
 
-  <text x="27" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">01 // FORMAÇÃO</text>
-  <text x="27" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Base Sólida em TI</text>
+  <!-- Icon Badge 01 (Graduation Cap) -->
+  <rect x="25" y="28" width="36" height="36" rx="10" fill="#0D241C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(33, 36)" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="10,2 1,6.5 10,11 19,6.5" />
+    <path d="M5 8.8 V13.8 C5 15.3 7.2 16.5 10 16.5 C12.8 16.5 15 15.3 15 13.8 V8.8" />
+    <line x1="19" y1="6.5" x2="19" y2="12.5" />
+  </g>
 
-  <text x="27" y="96" class="sans" font-size="13.5" fill="#C9D1D9">
-    <tspan fill="#34D399" font-weight="700">✓</tspan>
-    <tspan>  Técnico em ADS — Concluído</tspan>
+  <text x="73" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#10B981">01 // FORMAÇÃO</text>
+  <text x="73" y="62" class="sans" font-size="17" font-weight="700" fill="#F0F6FC">Base Sólida em TI</text>
+
+  <!-- Vertical Timeline -->
+  <line x1="36" y1="108" x2="36" y2="158" stroke="#26323F" stroke-width="2" />
+  <circle class="travel-dot" cx="36" cy="110" r="2.6" fill="#34D399" />
+
+  <!-- Node 1 -->
+  <circle cx="36" cy="108" r="9" fill="#0D241C" stroke="#10B981" stroke-width="1.4" />
+  <path d="M32 108.2 L34.8 111 L40.2 105.5" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="55" y="106" class="sans" font-size="13" font-weight="700" fill="#F0F6FC">Técnico em ADS</text>
+  <text x="55" y="122" class="mono" font-size="11" fill="#34D399">CONCLUÍDO</text>
+
+  <!-- Node 2 -->
+  <circle cx="36" cy="158" r="9" fill="#0D241C" stroke="#34D399" stroke-width="1.4" />
+  <circle class="pulse-dot" cx="36" cy="158" r="3.6" fill="#34D399" />
+  <text x="55" y="156" class="sans" font-size="13" font-weight="700" fill="#F0F6FC">Ciências da Computação</text>
+  <text x="55" y="172" class="mono" font-size="11" fill="#8B949E">4º de 8 semestres</text>
+
+  <!-- Animated Circular Progress Ring -->
+  <circle cx="318" cy="138" r="42" fill="#090E14" stroke="#1B2531" stroke-width="7" />
+  <circle class="ring-arc" cx="318" cy="138" r="42" fill="none" stroke="url(#bf-ring-grad)" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="263.9" stroke-dashoffset="132" transform="rotate(-90 318 138)" />
+  <text x="318" y="142" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#F0F6FC">50%</text>
+  <text x="318" y="157" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#34D399">4/8 SEM</text>
+
+  <!-- Bottom Telemetry Bar -->
+  <rect x="25" y="206" width="334" height="32" rx="9" fill="#080C12" stroke="#21262D" stroke-width="1" />
+  <circle class="pulse-dot" cx="42" cy="222" r="3" fill="#34D399" />
+  <text x="54" y="226" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.7" fill="#8B949E">STATUS · <tspan fill="#C9D1D9">GRADUAÇÃO EM ANDAMENTO</tspan></text>
+
+  <!-- ==================== PANEL 02: ESPECIALIDADES ==================== -->
+  <g clip-path="url(#bf-c2)">
+    <rect x="409" y="6" width="382" height="252" rx="16" fill="url(#bf-card-bg)" />
+    <rect x="409" y="6" width="382" height="252" fill="url(#bf-dots)" />
+    <rect x="409" y="6" width="382" height="252" fill="url(#bf-glow-br)" />
+    <rect x="409" y="6" width="382" height="2" fill="#10B981" fill-opacity="0.2" />
+    <rect class="beam-2" x="409" y="6" width="160" height="2.5" fill="url(#bf-beam)" />
+  </g>
+  <rect x="409" y="6" width="382" height="252" rx="16" fill="none" stroke="#21262D" stroke-width="1.2" />
+
+  <!-- Icon Badge 02 (Layers) -->
+  <rect x="433" y="28" width="36" height="36" rx="10" fill="#0D241C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(441, 36)" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="10,2 2,6 10,10 18,6" />
+    <polyline points="2,10 10,14 18,10" />
+    <polyline points="2,14 10,18 18,14" />
+  </g>
+
+  <text x="481" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#10B981">02 // ESPECIALIDADES</text>
+  <text x="481" y="62" class="sans" font-size="17" font-weight="700" fill="#F0F6FC">Web, Dados &amp; Automação</text>
+
+  <!-- Row 1 -->
+  <rect x="433" y="88" width="334" height="44" rx="10" fill="#111822" stroke="#222E3D" stroke-width="1" />
+  <circle cx="451" cy="110" r="4" fill="#10B981" />
+  <text x="465" y="106" class="sans" font-size="13" font-weight="700" fill="#F0F6FC">Desenvolvimento Web</text>
+  <text x="465" y="122" class="mono" font-size="10.5" fill="#8B949E">Front-end, Back-end &amp; APIs</text>
+  <rect class="eq-bar eq-d1" x="735" y="101" width="3" height="17" rx="1.5" fill="#10B981" />
+  <rect class="eq-bar eq-d2" x="741" y="101" width="3" height="17" rx="1.5" fill="#34D399" />
+  <rect class="eq-bar eq-d3" x="747" y="101" width="3" height="17" rx="1.5" fill="#10B981" />
+
+  <!-- Row 2 -->
+  <rect x="433" y="141" width="334" height="44" rx="10" fill="#111822" stroke="#222E3D" stroke-width="1" />
+  <circle cx="451" cy="163" r="4" fill="#34D399" />
+  <text x="465" y="159" class="sans" font-size="13" font-weight="700" fill="#F0F6FC">Dados &amp; SQL</text>
+  <text x="465" y="175" class="mono" font-size="10.5" fill="#8B949E">Modelagem &amp; MySQL</text>
+  <rect class="eq-bar eq-d4" x="735" y="154" width="3" height="17" rx="1.5" fill="#34D399" />
+  <rect class="eq-bar eq-d5" x="741" y="154" width="3" height="17" rx="1.5" fill="#10B981" />
+  <rect class="eq-bar eq-d6" x="747" y="154" width="3" height="17" rx="1.5" fill="#34D399" />
+
+  <!-- Row 3 -->
+  <rect x="433" y="194" width="334" height="44" rx="10" fill="#111822" stroke="#222E3D" stroke-width="1" />
+  <circle cx="451" cy="216" r="4" fill="#06B6D4" />
+  <text x="465" y="212" class="sans" font-size="13" font-weight="700" fill="#F0F6FC">Automação</text>
+  <text x="465" y="228" class="mono" font-size="10.5" fill="#8B949E">Scripts &amp; Projetos Práticos</text>
+  <rect class="eq-bar eq-d2" x="735" y="207" width="3" height="17" rx="1.5" fill="#10B981" />
+  <rect class="eq-bar eq-d6" x="741" y="207" width="3" height="17" rx="1.5" fill="#06B6D4" />
+  <rect class="eq-bar eq-d1" x="747" y="207" width="3" height="17" rx="1.5" fill="#34D399" />
+
+  <!-- ==================== PANEL 03: OBJETIVO ==================== -->
+  <g clip-path="url(#bf-c3)">
+    <rect x="817" y="6" width="382" height="252" rx="16" fill="url(#bf-card-bg)" />
+    <rect x="817" y="6" width="382" height="252" fill="url(#bf-dots)" />
+    <rect x="817" y="6" width="382" height="252" fill="url(#bf-glow-tl)" />
+    <rect x="817" y="6" width="382" height="2" fill="#10B981" fill-opacity="0.2" />
+    <rect class="beam-3" x="817" y="6" width="160" height="2.5" fill="url(#bf-beam)" />
+  </g>
+  <rect x="817" y="6" width="382" height="252" rx="16" fill="none" stroke="#21262D" stroke-width="1.2" />
+
+  <!-- Icon Badge 03 (Target) -->
+  <rect x="841" y="28" width="36" height="36" rx="10" fill="#0D241C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <g transform="translate(849, 36)" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="10" cy="10" r="7.5" />
+    <circle cx="10" cy="10" r="3.5" />
+    <circle cx="10" cy="10" r="1" fill="#34D399" />
+  </g>
+
+  <text x="889" y="42" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#10B981">03 // OBJETIVO</text>
+  <text x="889" y="62" class="sans" font-size="17" font-weight="700" fill="#F0F6FC">Aberto a Oportunidades</text>
+
+  <!-- Animated Radar Pulse Top-Right -->
+  <circle class="radar-ring-1" cx="1158" cy="46" r="8" fill="none" stroke="#10B981" stroke-width="1.4" />
+  <circle class="radar-ring-2" cx="1158" cy="46" r="8" fill="none" stroke="#34D399" stroke-width="1.2" />
+  <circle cx="1158" cy="46" r="4" fill="#34D399" />
+
+  <!-- Headline & Pitch -->
+  <text x="841" y="106" class="sans" font-size="16" font-weight="800" fill="#34D399">Estágio ou Dev Júnior</text>
+  <text x="841" y="132" class="sans" font-size="13.5" fill="#C9D1D9">Pronto para colaborar em projetos</text>
+  <text x="841" y="153" class="sans" font-size="13.5" fill="#C9D1D9">reais, gerar impacto com código limpo</text>
+  <text x="841" y="174" class="sans" font-size="13.5" fill="#8B949E">e evoluir tecnicamente junto com o time.</text>
+
+  <!-- Mini Terminal Status Strip -->
+  <rect x="841" y="200" width="334" height="38" rx="9" fill="#080C12" stroke="#10B981" stroke-opacity="0.4" stroke-width="1" />
+  <text x="857" y="223" class="mono" font-size="12.5" font-weight="600">
+    <tspan fill="#34D399">&gt; </tspan>
+    <tspan fill="#F0F6FC">open_to_work</tspan>
+    <tspan fill="#10B981"> --ready</tspan>
   </text>
-  <text x="27" y="121" class="sans" font-size="13.5" fill="#C9D1D9">
-    <tspan fill="#10B981" font-weight="700">▸</tspan>
-    <tspan>  Ciências da Computação — 4º/8</tspan>
-  </text>
-
-  <!-- Progress Bar -->
-  <text x="27" y="154" class="mono" font-size="11" fill="#8B949E">PROGRESSO DA GRADUAÇÃO</text>
-  <text x="357" y="154" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">50%</text>
-  <rect x="27" y="164" width="330" height="7" rx="3.5" fill="#161B22" stroke="#26323F" stroke-width="0.8" />
-  <rect x="27" y="164" width="165" height="7" rx="3.5" fill="url(#progress-fill)" />
-
-  <!-- CARD 02: ÁREAS DE FOCO -->
-  <g clip-path="url(#clip-c2)">
-    <rect x="409" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
-    <rect x="409" y="5" width="382" height="2.5" fill="url(#accent-top)" />
-  </g>
-  <rect x="409" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
-
-  <text x="435" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">02 // ÁREAS DE FOCO</text>
-  <text x="435" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Web, Dados &amp; Automação</text>
-
-  <g>
-    <circle cx="441" cy="96" r="3.5" fill="#10B981" />
-    <text x="456" y="100.5" class="sans" font-size="13.5" fill="#C9D1D9">Desenvolvimento Web &amp; APIs</text>
-
-    <circle cx="441" cy="128" r="3.5" fill="#34D399" />
-    <text x="456" y="132.5" class="sans" font-size="13.5" fill="#C9D1D9">Modelagem &amp; Banco de Dados</text>
-
-    <circle cx="441" cy="160" r="3.5" fill="#10B981" />
-    <text x="456" y="164.5" class="sans" font-size="13.5" fill="#C9D1D9">Automação &amp; Projetos Práticos</text>
-  </g>
-
-  <!-- CARD 03: PRÓXIMO PASSO -->
-  <g clip-path="url(#clip-c3)">
-    <rect x="817" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
-    <rect x="817" y="5" width="382" height="2.5" fill="url(#accent-top)" />
-  </g>
-  <rect x="817" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
-
-  <text x="843" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">03 // PRÓXIMO PASSO</text>
-  <text x="843" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Aberto a Oportunidades</text>
-
-  <text x="843" y="95" class="sans" font-size="13.5" fill="#8B949E">Buscando <tspan fill="#F0F6FC" font-weight="600">Estágio</tspan> ou vaga <tspan fill="#F0F6FC" font-weight="600">Júnior</tspan> para</text>
-  <text x="843" y="116" class="sans" font-size="13.5" fill="#8B949E">colaborar em projetos reais e evoluir</text>
-  <text x="843" y="137" class="sans" font-size="13.5" fill="#8B949E">tecnicamente junto com a equipe.</text>
-
-  <!-- Bottom Pill -->
-  <rect x="843" y="155" width="194" height="28" rx="14" fill="#0D241C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-  <circle class="pulse-dot" cx="860" cy="169" r="3.5" fill="#34D399" />
-  <text x="873" y="173" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#34D399">READY TO CONTRIBUTE</text>
+  <rect class="cursor-blink" x="1032" y="211" width="8" height="15" rx="1.5" fill="#34D399" />
 </svg>
