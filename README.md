@@ -59,13 +59,13 @@ Desenvolvedor Web em formação, técnico em **Análise e Desenvolvimento de Sis
 <div align="center">
   <img
     height="172"
-    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&icon_color=34D399&text_color=C9D1D9&border_radius=12&cache_seconds=86400"
+    src="https://github-stats-extended.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&icon_color=34D399&text_color=C9D1D9&ring_color=10B981&border_radius=12&locale=pt-br&cache_seconds=86400"
     alt="Estatísticas do GitHub de Felipe Silva"
   />
   &nbsp;
   <img
     height="172"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&text_color=C9D1D9&border_radius=12&cache_seconds=86400"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&text_color=C9D1D9&border_radius=12&locale=pt-br&cache_seconds=86400"
     alt="Linguagens mais utilizadas por Felipe Silva"
   />
 </div>
@@ -84,7 +84,7 @@ Desenvolvedor Web em formação, técnico em **Análise e Desenvolvimento de Sis
 <div align="center">
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Lipe9&bg_color=0D1117&color=8B949E&line=10B981&point=34D399&area=true&area_color=10B981&hide_border=false&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Lipe9&bg_color=0D1117&color=8B949E&line=10B981&point=34D399&area=true&area_color=10B981&hide_border=true&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es"
     alt="Gráfico de atividade de contribuições no GitHub"
   />
 </div>
