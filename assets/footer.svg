@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Felipe Silva — @Lipe9">
+  <defs>
+    <linearGradient id="foot-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1017" />
+      <stop offset="100%" stop-color="#0F1722" />
+    </linearGradient>
+
+    <radialGradient id="foot-glow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="65%" stop-color="#10B981" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="foot-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#21262D" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#21262D" />
+    </linearGradient>
+
+    <pattern id="foot-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#10B981" fill-opacity="0.1" />
+    </pattern>
+
+    <clipPath id="foot-clip">
+      <rect x="1" y="1" width="1198" height="102" rx="14" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#foot-clip)">
+    <rect x="1" y="1" width="1198" height="102" rx="14" fill="url(#foot-bg)" />
+    <rect x="1" y="1" width="1198" height="102" fill="url(#foot-dots)" />
+    <rect x="1" y="1" width="1198" height="102" fill="url(#foot-glow)" />
+  </g>
+  <rect x="1" y="1" width="1198" height="102" rx="14" fill="none" stroke="url(#foot-border)" stroke-width="1.2" />
+
+  <text x="600" y="48" text-anchor="middle" class="mono" font-size="13" font-weight="600" letter-spacing="1.4">
+    <tspan fill="#34D399">&lt;/&gt;</tspan>
+    <tspan fill="#F0F6FC">  FELIPE SILVA</tspan>
+    <tspan fill="#484F58">  ·  </tspan>
+    <tspan fill="#10B981">@LIPE9</tspan>
+    <tspan fill="#484F58">  ·  </tspan>
+    <tspan fill="#8B949E">WEB, DADOS &amp; AUTOMAÇÃO</tspan>
+  </text>
+
+  <text x="600" y="73" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.8" fill="#6E7681">Construindo código limpo, automações inteligentes e evolução contínua.</text>
+</svg>

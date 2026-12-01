@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="1200" height="206" role="img" aria-label="Formação, Áreas de Foco e Disponibilidade">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1017" />
+      <stop offset="100%" stop-color="#121923" />
+    </linearGradient>
+
+    <linearGradient id="accent-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="progress-fill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <clipPath id="clip-c1"><rect x="1" y="5" width="382" height="196" rx="14" /></clipPath>
+    <clipPath id="clip-c2"><rect x="409" y="5" width="382" height="196" rx="14" /></clipPath>
+    <clipPath id="clip-c3"><rect x="817" y="5" width="382" height="196" rx="14" /></clipPath>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- CARD 01: FORMAÇÃO -->
+  <g clip-path="url(#clip-c1)">
+    <rect x="1" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
+    <rect x="1" y="5" width="382" height="2.5" fill="url(#accent-top)" />
+  </g>
+  <rect x="1" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
+
+  <text x="27" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">01 // FORMAÇÃO</text>
+  <text x="27" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Base Sólida em TI</text>
+
+  <text x="27" y="96" class="sans" font-size="13.5" fill="#C9D1D9">
+    <tspan fill="#34D399" font-weight="700">✓</tspan>
+    <tspan>  Técnico em ADS — Concluído</tspan>
+  </text>
+  <text x="27" y="121" class="sans" font-size="13.5" fill="#C9D1D9">
+    <tspan fill="#10B981" font-weight="700">▸</tspan>
+    <tspan>  Ciências da Computação — 4º/8</tspan>
+  </text>
+
+  <!-- Progress Bar -->
+  <text x="27" y="154" class="mono" font-size="11" fill="#8B949E">PROGRESSO DA GRADUAÇÃO</text>
+  <text x="357" y="154" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">50%</text>
+  <rect x="27" y="164" width="330" height="7" rx="3.5" fill="#161B22" stroke="#26323F" stroke-width="0.8" />
+  <rect x="27" y="164" width="165" height="7" rx="3.5" fill="url(#progress-fill)" />
+
+  <!-- CARD 02: ÁREAS DE FOCO -->
+  <g clip-path="url(#clip-c2)">
+    <rect x="409" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
+    <rect x="409" y="5" width="382" height="2.5" fill="url(#accent-top)" />
+  </g>
+  <rect x="409" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
+
+  <text x="435" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">02 // ÁREAS DE FOCO</text>
+  <text x="435" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Web, Dados &amp; Automação</text>
+
+  <g>
+    <circle cx="441" cy="96" r="3.5" fill="#10B981" />
+    <text x="456" y="100.5" class="sans" font-size="13.5" fill="#C9D1D9">Desenvolvimento Web &amp; APIs</text>
+
+    <circle cx="441" cy="128" r="3.5" fill="#34D399" />
+    <text x="456" y="132.5" class="sans" font-size="13.5" fill="#C9D1D9">Modelagem &amp; Banco de Dados</text>
+
+    <circle cx="441" cy="160" r="3.5" fill="#10B981" />
+    <text x="456" y="164.5" class="sans" font-size="13.5" fill="#C9D1D9">Automação &amp; Projetos Práticos</text>
+  </g>
+
+  <!-- CARD 03: PRÓXIMO PASSO -->
+  <g clip-path="url(#clip-c3)">
+    <rect x="817" y="5" width="382" height="196" rx="14" fill="url(#card-bg)" />
+    <rect x="817" y="5" width="382" height="2.5" fill="url(#accent-top)" />
+  </g>
+  <rect x="817" y="5" width="382" height="196" rx="14" fill="none" stroke="#21262D" stroke-width="1.2" />
+
+  <text x="843" y="36" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#10B981">03 // PRÓXIMO PASSO</text>
+  <text x="843" y="64" class="sans" font-size="18.5" font-weight="700" fill="#F0F6FC">Aberto a Oportunidades</text>
+
+  <text x="843" y="95" class="sans" font-size="13.5" fill="#8B949E">Buscando <tspan fill="#F0F6FC" font-weight="600">Estágio</tspan> ou vaga <tspan fill="#F0F6FC" font-weight="600">Júnior</tspan> para</text>
+  <text x="843" y="116" class="sans" font-size="13.5" fill="#8B949E">colaborar em projetos reais e evoluir</text>
+  <text x="843" y="137" class="sans" font-size="13.5" fill="#8B949E">tecnicamente junto com a equipe.</text>
+
+  <!-- Bottom Pill -->
+  <rect x="843" y="155" width="194" height="28" rx="14" fill="#0D241C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+  <circle class="pulse-dot" cx="860" cy="169" r="3.5" fill="#34D399" />
+  <text x="873" y="173" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#34D399">READY TO CONTRIBUTE</text>
+</svg>

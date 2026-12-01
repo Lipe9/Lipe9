@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 42" width="176" height="42" role="img" aria-label="Seguir no Instagram">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="174" height="40" rx="10" fill="#131922" stroke="#26323F" stroke-width="1.2" />
+  <!-- Instagram Camera Icon -->
+  <g transform="translate(22, 12)">
+    <rect x="1" y="1" width="16" height="16" rx="4.5" fill="none" stroke="#E4405F" stroke-width="1.8" />
+    <circle cx="9" cy="9" r="3.6" fill="none" stroke="#E4405F" stroke-width="1.7" />
+    <circle cx="13.4" cy="4.6" r="1.1" fill="#E4405F" />
+  </g>
+  <text x="50" y="25.5" class="mono" font-size="12.5" font-weight="600" letter-spacing="0.8" fill="#E6EDF3">INSTAGRAM</text>
+</svg>

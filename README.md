@@ -1,97 +1,126 @@
-<!-- Banner principal -->
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020806,35:063B1C,72:05A84F,100:39FF14&section=header&text=Felipe%20Silva&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38"
-    alt="Felipe Silva — Banner personalizado"
-  />
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=Tecnologia;Desenvolvimento+Web;Dados+e+Automa%C3%A7%C3%A3o"
-    alt="Tecnologia, Desenvolvimento Web e Dados"
-  />
+  <img src="assets/hero-banner.svg" alt="Felipe Silva — Desenvolvedor Web em formação" width="100%" />
 </div>
 
-<p align="center">
-  <img src="img/banner-lipe2.png" alt="Banner personalizado de Felipe Silva" width="100%" />
-</p>
-
-# Olá! Eu sou Felipe Silva 👋
-
-**Desenvolvedor Web em formação**, técnico em **Análise e Desenvolvimento de Sistemas** e estudante de **Ciências da Computação** — atualmente no **4º de 8 semestres**.
-
-Sou movido pela aprendizagem contínua e busco oportunidades de **estágio ou vaga júnior** para colaborar em projetos reais, evoluir tecnicamente e contribuir com soluções eficientes para pessoas e empresas.
+<br />
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fellipe125-/)
-[![Instagram](https://img.shields.io/badge/Instagram-Seguir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipezy_9)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://felipecard.netlify.app/)
-
+  <a href="https://felipecard.netlify.app/">
+    <img src="assets/btn-portfolio.svg" alt="Acessar Portfólio" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/fellipe125-/">
+    <img src="assets/btn-linkedin.svg" alt="Conectar no LinkedIn" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/felipezy_9">
+    <img src="assets/btn-instagram.svg" alt="Seguir no Instagram" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Lipe9?tab=repositories">
+    <img src="assets/btn-github.svg" alt="Explorar Repositórios no GitHub" height="42" />
+  </a>
 </div>
 
-## 🌱 Sobre mim
+<br />
 
-- 🎓 Técnico em **Análise e Desenvolvimento de Sistemas** concluído
-- 🎓 Bacharelado em **Ciências da Computação** em andamento · 4º de 8 semestres
-- 💻 Interesse em desenvolvimento **Web**, dados e automação
-- 🎯 Disponível para oportunidades de **estágio e desenvolvimento júnior**
-- 🚀 Foco em evoluir constantemente por meio de projetos práticos
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</div>
 
-## 🛠️ Tecnologias
+## Sobre mim
 
-### Front-end
+Desenvolvedor Web em formação, técnico em **Análise e Desenvolvimento de Sistemas** e graduando em **Ciências da Computação** (4º de 8 semestres). Movido por aprendizagem contínua, busco oportunidades de **estágio ou desenvolvimento júnior** para contribuir em projetos reais com código limpo, foco em produto e soluções eficientes em **Web, Dados e Automação**.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+<div align="center">
+  <img src="assets/bento-focus.svg" alt="Formação, Áreas de Foco e Disponibilidade" width="100%" />
+</div>
 
-### Back-end
+<br />
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111827)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</div>
 
-### Mobile
+## Stack Tecnológica
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<div align="center">
+  <img src="assets/tech-stack.svg" alt="Stack Tecnológica de Felipe Silva" width="100%" />
+</div>
 
-### Banco de dados e ferramentas
+<br />
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</div>
 
-## 📊 Estatísticas do GitHub
+## Estatísticas &amp; Atividade no GitHub
 
 <div align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&cache_seconds=86400"
+    height="172"
+    src="https://github-readme-stats.vercel.app/api?username=Lipe9&show_icons=true&rank_icon=github&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&icon_color=34D399&text_color=C9D1D9&border_radius=12&cache_seconds=86400"
     alt="Estatísticas do GitHub de Felipe Silva"
   />
+  &nbsp;
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9&cache_seconds=86400"
+    height="172"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lipe9&layout=compact&langs_count=8&hide_border=false&bg_color=0D1117&border_color=21262D&title_color=10B981&text_color=C9D1D9&border_radius=12&cache_seconds=86400"
     alt="Linguagens mais utilizadas por Felipe Silva"
   />
 </div>
 
-## 📬 Contato
+<br />
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fellipe125-/)
-[![Instagram](https://img.shields.io/badge/Instagram-felipezy_9-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/felipezy_9)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-39FF14?style=for-the-badge&logo=googlechrome&logoColor=050505)](https://felipecard.netlify.app/)
-
-</div>
-
-<!-- Footer na parte inferior da página -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:020806,50:05A84F,100:39FF14&section=footer"
-    alt="Footer verde neon"
+    src="https://streak-stats.demolab.com?user=Lipe9&background=0D1117&border=21262D&stroke=21262D&ring=10B981&fire=34D399&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=10B981&sideLabels=8B949E&dates=6E7681&border_radius=12&locale=pt_BR"
+    alt="Sequência de contribuições no GitHub de Felipe Silva"
   />
+</div>
+
+<br />
+
+<div align="center">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Lipe9&bg_color=0D1117&color=8B949E&line=10B981&point=34D399&area=true&area_color=10B981&hide_border=false&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es"
+    alt="Gráfico de atividade de contribuições no GitHub"
+  />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+</div>
+
+## Vamos Conversar?
+
+Aberto a oportunidades de **estágio**, **vagas júnior** e colaborações técnicas em desenvolvimento web, dados e automação. Escolha seu canal preferido para se conectar:
+
+<br />
+
+<div align="center">
+  <a href="https://felipecard.netlify.app/">
+    <img src="assets/btn-portfolio.svg" alt="Acessar Portfólio" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/fellipe125-/">
+    <img src="assets/btn-linkedin.svg" alt="Conectar no LinkedIn" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/felipezy_9">
+    <img src="assets/btn-instagram.svg" alt="Seguir no Instagram" height="42" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Lipe9?tab=repositories">
+    <img src="assets/btn-github.svg" alt="Explorar Repositórios no GitHub" height="42" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/footer.svg" alt="Felipe Silva — @Lipe9" width="100%" />
 </div>

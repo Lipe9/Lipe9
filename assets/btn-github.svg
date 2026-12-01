@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 42" width="188" height="42" role="img" aria-label="Explorar Repositórios no GitHub">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="186" height="40" rx="10" fill="#131922" stroke="#26323F" stroke-width="1.2" />
+  <!-- Code Branch Icon -->
+  <g transform="translate(21, 11)" fill="none" stroke="#34D399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="6" cy="4.5" r="2.2" />
+    <circle cx="6" cy="15.5" r="2.2" />
+    <circle cx="14.5" cy="7.5" r="2.2" />
+    <line x1="6" y1="6.7" x2="6" y2="13.3" />
+    <path d="M14.5 9.7 C14.5 13 6 11 6 13.3" />
+  </g>
+  <text x="48" y="25.5" class="mono" font-size="12.5" font-weight="600" letter-spacing="0.8" fill="#E6EDF3">REPOSITÓRIOS</text>
+</svg>
